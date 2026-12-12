@@ -13,8 +13,13 @@ class GroceryTile extends StatelessWidget {
       padding: const EdgeInsets.all(8.0),
       child: ListTile(
         // TODO Task 1.1 : display a 20x20 square with the category color
-
+        leading: Container(
+          width: 20,
+          height: 20, 
+          color: grocery.category.color,
+        ),
         title: Text(grocery.name),
+        trailing: Text(grocery.quantity.toString()),
 
         // TODO Task 1.2 : display the grocery quantity
       ),
